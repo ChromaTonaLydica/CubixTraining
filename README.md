@@ -9,6 +9,7 @@ Here I am supposed to write an in-depth paragraph about the project and overview
 Let' see how it starts and where it gets to by the end of the training.
 
 - Week 7 Homework: Spotify Playlist Analysis & GitHub Practice
+- Week 10 Homework: Simplify JSON Reading from S3 – Refactor Your Lambda 
 
 
 ## Getting Started
