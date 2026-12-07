@@ -12,6 +12,7 @@ Let' see how it starts and where it gets to by the end of the training.
 - Week 10 Homework: Simplify JSON Reading from S3 – Refactor Your Lambda
   
   Added:
+  
            D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_extract.ipynb
            D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_transform.ipynb
            D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_transform_functions.ipynb
