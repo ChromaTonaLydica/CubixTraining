@@ -1,69 +1,104 @@
-# CubixTraining
 
-This project is started to collect all files, notebooks created throughout a data engineering fundamental training.
-The content is meant for the final exam at week 12, when training participants will be asked to share their project on GitHub.
+# AWS Data Engineering Training
 
-## Description
+This repository contains my work completed during the **Cubix Data Engineering Training**.
 
-Here I am supposed to write an in-depth paragraph about the project and overview of use.
-Let' see how it starts and where it gets to by the end of the training.
+The project demonstrates a complete data engineering workflow, from collecting raw data through building analytical datasets and visualizing the results.
 
-- Week 7 Homework: Spotify Playlist Analysis & GitHub Practice
-- Week 10 Homework: Simplify JSON Reading from S3 – Refactor Your Lambda
-  
-  Added:
-  
-           D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_extract.ipynb
-           D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_transform.ipynb
-           D:\Documents\Training\CUBIXEDU_DataEngineer\AWS\src\notebooks\HOMEWORK_W10_transform_functions.ipynb
+---
 
+## 📌 Project Overview
 
-## Getting Started
+This project combines publicly available datasets to analyze **Chicago taxi trips** together with **historical weather data**.
 
-### Dependencies
+### Data Sources
 
-* Curiosity
-* Mindset prepared for learning, dealing with challenges, experiencing failure and success
+- Chicago Taxi Trips Dataset
+- Open-Meteo Historical Weather API
 
-### Installing
+---
 
-* VS Code
-* Git, GitHub
+## 🛠️ Technologies
 
-### Executing program
+- Python
+- Pandas
+- SQL
+- AWS Lambda
+- Amazon S3
+- Amazon Athena
+- Git & GitHub
+- Jupyter Notebook
+- Matplotlib
 
-* How to run the program
-* Step-by-step bullets
+---
+
+## 📊 Project Workflow
+
+1. Collect taxi trip data from the Chicago Data Portal.
+2. Collect historical weather data from the Open-Meteo API.
+3. Store the raw datasets in Amazon S3.
+4. Transform and clean the data using Python and Pandas.
+5. Build analytical datasets.
+6. Analyze the data using SQL in Amazon Athena.
+7. Create visualizations with Matplotlib.
+
+---
+
+## 📂 Repository Structure
+
+```text
+src/
+├── lambda/
+├── notebooks/
+├── sql/
+└── ...
 ```
-code blocks for commands
-```
 
-## Help
+---
 
-Any advise for common problems or issues.
-```
-command to run if program contains helper info
-```
+## 📈 Example Visualizations
 
-## Authors
+### Top 10 Taxi Companies by Fare Revenue
 
-Peter
+<img src="images/top_10_companies.png" width="700">
 
 
+### Number of Taxi Rides by Weekday
 
-## Version History
+<img src="images/rides_by_weekday.png" width="700">
 
-* 0.2
-    * Various bug fixes and optimizations, extended knowledge and experiences
-    * Who knows...
-* 0.1
-    * Initial Release
 
-## License
+### Distribution of Trip Distances
 
-This project is not related to any license at beginning.
+<img src="images/distribution_of_trip_distances.png" width="700">
 
-## Acknowledgments
 
-Anybody is welcome to support the first steps on this road to somewhere exciting...
-Inspiration, code snippets, etc.
+### Payment Type Distribution
+
+<img src="images/payment_type_distribution.png" width="700">
+
+
+### Taxi Trips by Rain Intensity
+
+<img src="images/trips_by_rain_intensity.png" width="700">
+---
+
+## 🎯 Learning Objectives
+
+This project provided hands-on experience with:
+
+- Python programming
+- Data transformation using Pandas
+- REST API integration
+- AWS cloud services
+- SQL data analysis
+- Git version control
+- Data visualization
+
+---
+
+## 👤 Author
+
+**Peter Somi**
+
+Completed as part of the **Cubix Data Engineering Training**.
