@@ -1,4 +1,5 @@
 .venv
 data
+Homeworks
 packages_for_lambda
 .env
