@@ -46,6 +46,7 @@ This project combines publicly available datasets to analyze **Chicago taxi trip
 ## 📂 Repository Structure
 
 ```text
+images/
 src/
 ├── homeworks/
 └── notebooks/
