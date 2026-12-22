@@ -1,9 +1,7 @@
 
-# AWS Data Engineering Training
+# Chicago Taxi Trips
 
-This repository contains my work completed during the **Cubix Data Engineering Training**.
-
-The project demonstrates a complete data engineering workflow, from collecting raw data through building analytical datasets and visualizing the results.
+The project demonstrates a complete data engineering workflow, from scheduled daily collection of raw data through building analytical datasets and visualizing the results.
 
 ---
 
@@ -25,6 +23,7 @@ This project combines publicly available datasets to analyze **Chicago taxi trip
 - SQL
 - AWS Lambda
 - Amazon S3
+- Amazon Glue
 - Amazon Athena
 - Git & GitHub
 - Jupyter Notebook
@@ -36,11 +35,11 @@ This project combines publicly available datasets to analyze **Chicago taxi trip
 
 1. Collect taxi trip data from the Chicago Data Portal.
 2. Collect historical weather data from the Open-Meteo API.
-3. Store the raw datasets in Amazon S3.
-4. Transform and clean the data using Python and Pandas.
-5. Build analytical datasets.
+3. Store the raw datasets as .csv files in Amazon S3.
+4. Transform and clean the data using Python and Pandas in AWS Lambda.
+5. Build analytical datasets from .csv files by Amazon Glue crawlers.
 6. Analyze the data using SQL in Amazon Athena.
-7. Create visualizations with Matplotlib.
+7. Create datamodel locally in VS Code for visualizations with Matplotlib.
 
 ---
 
@@ -48,10 +47,9 @@ This project combines publicly available datasets to analyze **Chicago taxi trip
 
 ```text
 src/
-├── lambda/
-├── notebooks/
-├── sql/
-└── ...
+├── homeworks/
+└── notebooks/
+
 ```
 
 ---
@@ -63,9 +61,9 @@ src/
 <img src="images/top_10_companies.png" width="700">
 
 
-### Number of Taxi Rides by Weekday
+### Number of Taxi Trips by Weekday
 
-<img src="images/rides_by_weekday.png" width="700">
+<img src="images/taxi_trips_by_weekday.png" width="700">
 
 
 ### Distribution of Trip Distances
@@ -78,9 +76,9 @@ src/
 <img src="images/payment_type_distribution.png" width="700">
 
 
-### Taxi Trips by Rain Intensity
+### Average Number of Taxi Trips by Rain Intensity
 
-<img src="images/trips_by_rain_intensity.png" width="700">
+<img src="images/average_taxi_trips_by_rain_intensity.png" width="700">
 ---
 
 ## 🎯 Learning Objectives
